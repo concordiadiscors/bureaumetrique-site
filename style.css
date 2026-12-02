@@ -1,0 +1,18 @@
+/* House tokens from atelier kit 0.1.0 (kit/generated/tokens.css) */
+:root{--house-color-crimson:#9c2839;--house-color-ink:#292626;--house-color-paper:#fffaf2;--house-color-secondary:#6c5e52;--house-color-rule:#c9bdb0;--house-font-text:"Source Serif 4",serif}
+*{box-sizing:border-box}
+html{background:var(--house-color-paper);color:var(--house-color-ink)}
+body{margin:0;font-family:var(--house-font-text);font-size:18px;line-height:1.55;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:34rem;margin:0 auto;padding:4rem 16px 2rem}
+.home main{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.seal{width:132px;height:132px;display:block}
+.home .seal{width:168px;height:168px;margin-bottom:2.5rem}
+h1{font-weight:300;font-size:1.05rem;letter-spacing:.32em;text-transform:uppercase;margin:0 0 1rem}
+.line{color:var(--house-color-secondary);margin:0}
+.datum{width:84px;height:12px;margin:1.75rem auto 0;display:block}
+footer{width:100%;max-width:34rem;margin:0 auto;padding:1.5rem 16px 2rem;border-top:1px solid var(--house-color-rule);font-size:.85rem;color:var(--house-color-secondary);display:flex;justify-content:space-between;gap:1rem}
+a{color:var(--house-color-crimson);text-underline-offset:.15em}
+.doc h1{text-align:left;margin-top:2rem}
+.doc h2{font-weight:600;font-size:1rem;margin:2rem 0 .4rem}
+.doc p,.doc li{margin:.4rem 0}
+.doc .seal{width:64px;height:64px}

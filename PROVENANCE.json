@@ -1,0 +1,14 @@
+{
+  "source_repo": "concordiadiscors/atelier",
+  "source_commit": "e7d269e",
+  "files": {
+    "seal.svg": {
+      "source": "reviews/house/2026-11-28-house-style/refine-2/maker-b/mark-30mm-disc.svg",
+      "sha256": "40f7818b6963aa5ab2176ea8410720a4fa15b11c6fa6bc17e119b33473466ec2"
+    },
+    "favicon.svg": {
+      "source": "reviews/house/2026-11-28-house-style/refine-2/maker-b/mark-32px-disc.svg",
+      "sha256": "2c1af0d3c61316a5d0050b4ee990fd1517a02aa3bbed4c32b94d1d733c9264e7"
+    }
+  }
+}
